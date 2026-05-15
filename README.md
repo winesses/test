@@ -14,7 +14,7 @@
 
 ## Запуск тестgit add
 
-Тесты написаны с использованием библиотеки pytest. Для установки введите:
+Тесты написаны с использованием библиотеки pytest. Для установки введите: nkjnuknlubn
 ```bash
 pip install pytest
 ```
@@ -24,7 +24,4 @@ pip install pytest
 pytest
 ```
 
-## Автор
-
-Kodland
-## Вношу изменения kzkzkzkzzkzk
+## Авт
